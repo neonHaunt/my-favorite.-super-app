@@ -1,0 +1,9 @@
+
+fastapi==0.104.1
+uvicorn==0.24.0
+playwright==1.40.0
+beautifulsoup4==4.12.2
+requests==2.31.0
+python-jose[cryptography]==3.3.0
+google-cloud-aiplatform==1.36.0
+pydantic==2.5.2

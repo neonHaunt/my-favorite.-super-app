@@ -1,0 +1,9 @@
+{
+  "name": "My Favorite - AI Concierge",
+  "description": "A high-end, AI-powered lifestyle and entertainment concierge for music, movies, recipes, and ticketing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
